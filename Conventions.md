@@ -1,5 +1,6 @@
 # Layer Naming
 
+- Use `Presentation Attributes` when exporting SVG from Illustrator
 - ever layer has a unique, descriptive, and short name
   - e.g., use frog-eyes and pig-eyes to distinguish the corresponding eyes
 - Only use lowercase and hyphens
